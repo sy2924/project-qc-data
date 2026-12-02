@@ -3512,7 +3512,7 @@ N=1管，且6ml≤N≤10ml，不合格，需分离
 "650","RSPM2026081","LK205","燃石利清®组织版","/","切片（N含HE片）：
 N＞10张，不合格
 N＜6张，不合格","暂存等通知","≤10张","/"
-"651","RSPS2026006/RSPL2026022","LK513","myChoiceHRDPlus","由实验室贴M码","一、切片：
+"651","RSPS2026006","LK513","myChoiceHRDPlus","由实验室贴M码","一、切片：
 N含空白玻片或HE片，反馈并暂停
 N≠20张，不合格
 
@@ -3530,7 +3530,7 @@ N≠20张，不合格
 7、取材部位（Site/Organ of Biopsy）勾选Bone或Bone Marrow，“Has sample been decalcified”勾选非No
 8、取材部位（Site/Organ of Biopsy）勾选Bone或Bone Marrow以外选项，“Has sample been decalcified”勾选非Not Applicabl
 9、Fixative Type勾选Other、Fix Type Other未填写","/","20张","/"
-"652","RSPS2026006/RSPL2026022","LK306","OncoCompass®Plus血浆版UMI","由实验室贴M码","一、全血：
+"652","RSPS2026006","LK306","OncoCompass®Plus血浆版UMI","由实验室贴M码","一、全血：
 需在系统上分别记录每管全血的体积
 采血管取材日期-样本接收日期时间差>7天，不合格，暂不分离
 采血管上无任何标记信息（受试者筛选号E-code码和样本标记信息KITID/Accession），不合格，暂不分离
@@ -3554,6 +3554,48 @@ N=1管，且N＜6ml，不合格，暂不分离
 8、申请单信息未填写、漏填、不清晰或不一致，包括有标记编号（Kit ID/Accession）、诊断（Diagnosis）、全血数量（Whole blood volume submitted）
 9、送检2管血，采血管分别标记A41和A42，样本采集信息（Sample Collection Information）出现勾选
 10、仅送检1管血（标记A41），样本采集信息（Sample Collection Information）两项均未勾选或勾选A41；如仅送检1管血（标记A42）同理","/","≤2管","/"
-"653","RSPL2026020","LK101","燃石朗克®组织版","由实验室贴M码","/","/","/","无SSP"
-"654","RSPM2026086","LK190","燃石朗清®ProCDx血浆版","/","到样后反馈","暂存等通知","/","SSP未生效"
-"655","RSPM2026086","LK194","燃石朗清®Pro血浆版UMI","/","到样后反馈","暂存等通知","/","SSP未生效"
+"653","RSPL2026022","LK513","myChoiceHRDPlus","由实验室贴M码","一、切片：
+N含空白玻片或HE片，反馈并暂停
+N≠20张，不合格
+
+二、样本如有以下情况，反馈并暂停：
+1、切片上无任何标记
+2、样本上受试者筛选号（E-code）和样本标记信息（KITID/Accession）两者任一缺少
+
+三、申请单审核如有以下情况，反馈并暂停：
+1、样本随附申请单非原件
+2、申请单预打印信息出现手动修改，包括有Protocol ID、标记编号（Kit ID /Accession）、 Site Number、E-code码等
+3、Protocol ID非D972DC00001
+4、Year of Birth漏填、错写、不清晰或者＜18周岁
+5、Gender 未勾选或勾选Female
+6、申请单信息未填写、漏填、不清晰、不一致或有修改未签名，包括有标记编号（Kit ID/Accession）、诊断（Diagnosis）、样本类型（Specimen type submitted）、Accession Suffix、Block ID、Collection Method、Site of Collection/Tumor type、样本数量（Number of slides submitted）
+7、取材部位（Site/Organ of Biopsy）勾选Bone或Bone Marrow，“Has sample been decalcified”勾选非No
+8、取材部位（Site/Organ of Biopsy）勾选Bone或Bone Marrow以外选项，“Has sample been decalcified”勾选非Not Applicabl
+9、Fixative Type勾选Other、Fix Type Other未填写","/","20张","/"
+"654","RSPL2026022","LK306","OncoCompass®Plus血浆版UMI","由实验室贴M码","一、全血：
+需在系统上分别记录每管全血的体积
+采血管取材日期-样本接收日期时间差>7天，不合格，暂不分离
+采血管上无任何标记信息（受试者筛选号E-code码和样本标记信息KITID/Accession），不合格，暂不分离
+N＞2管，不合格，暂不分离
+N=2管，且其中一管＜6ml，不合格，线下流转分离
+N=2管，且两管均＜6ml，不合格，暂不分离
+N=1管，且N＜6ml，不合格，暂不分离
+
+二、样本如有以下情况，反馈并暂停：
+1、样本管上受试者筛选号（E-code码）和样本标记信息（KITID/Accession）两者任一缺少
+2、未使用Streck采血管
+
+三、申请单审核如有以下情况，反馈并暂停：
+1、样本随附申请单非原件；
+2、申请单预打印信息出现手动修改，包括有Protocol ID、标记编号（Kit ID /Accession）、 Site Number、E-code码等；
+3、Protocol ID非D972DC00001；
+4、Year of Birth漏填、错写、不清晰或者＜18周岁；
+5、Gender 未勾选或勾选Female；
+6、Collection Date&Time未填写或格式不正确；
+7、Allogenic transplant received（异体输血）未涂黑或勾选“Yes，within14days”
+8、申请单信息未填写、漏填、不清晰或不一致，包括有标记编号（Kit ID/Accession）、诊断（Diagnosis）、全血数量（Whole blood volume submitted）
+9、送检2管血，采血管分别标记A41和A42，样本采集信息（Sample Collection Information）出现勾选
+10、仅送检1管血（标记A41），样本采集信息（Sample Collection Information）两项均未勾选或勾选A41；如仅送检1管血（标记A42）同理","/","≤2管","/"
+"655","RSPL2026020","LK101","燃石朗克®组织版","由实验室贴M码","/","/","/","无SSP"
+"656","RSPM2026086","LK190","燃石朗清®ProCDx血浆版","/","到样后反馈","暂存等通知","/","SSP未生效"
+"657","RSPM2026086","LK194","燃石朗清®Pro血浆版UMI","/","到样后反馈","暂存等通知","/","SSP未生效"
